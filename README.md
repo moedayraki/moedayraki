@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">13% of Americans actually believe that some parts of the moon are made of cheese.</p>
+<p id="fact">Leonardo Da Vinci invented the scissors.</p>
 </div>
 <br>
 <div align="center">
