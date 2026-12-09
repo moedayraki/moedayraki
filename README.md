@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">There are no clocks in Las Vegas gambling casinos.</p>
+<p id="fact">The toothbrush was invented in China in 1498.</p>
 </div>
 <br>
 <div align="center">
