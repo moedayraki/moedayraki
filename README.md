@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">The toothbrush was invented in China in 1498.</p>
+<p id="fact">US Dollar bills are made out of cotton and linen.</p>
 </div>
 <br>
 <div align="center">
