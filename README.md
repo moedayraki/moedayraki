@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">US Dollar bills are made out of cotton and linen.</p>
+<p id="fact">Paper was invented early in the second century by Chinese eunuch.</p>
 </div>
 <br>
 <div align="center">
