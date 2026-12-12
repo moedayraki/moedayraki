@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Paper was invented early in the second century by Chinese eunuch.</p>
+<p id="fact">King Louis XIX ruled France for 15 minutes.</p>
 </div>
 <br>
 <div align="center">
