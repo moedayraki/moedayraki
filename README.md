@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">In 1984, a Canadian farmer began renting advertising space on his cows.</p>
+<p id="fact">Present population of 5 billion plus people of the world is predicted to become 15 billion by 2080.</p>
 </div>
 <br>
 <div align="center">
