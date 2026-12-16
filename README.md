@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Present population of 5 billion plus people of the world is predicted to become 15 billion by 2080.</p>
+<p id="fact">Only one in two billion people will live to be 116 or older.</p>
 </div>
 <br>
 <div align="center">
