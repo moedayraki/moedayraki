@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Only one in two billion people will live to be 116 or older.</p>
+<p id="fact">There were 240 pedestrian fatalities in New York City in 1994.</p>
 </div>
 <br>
 <div align="center">
