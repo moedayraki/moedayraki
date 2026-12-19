@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">There were 240 pedestrian fatalities in New York City in 1994.</p>
+<p id="fact">Shakespeare invented the words “assassination” and “bump.”</p>
 </div>
 <br>
 <div align="center">
