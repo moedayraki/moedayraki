@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">When possums are playing `possum`, they are not "playing." They actually pass out from sheer terror.</p>
+<p id="fact">The Bible, the world's best-selling book, is also the world's most shoplifted book.</p>
 </div>
 <br>
 <div align="center">
