@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">The Bible, the world's best-selling book, is also the world's most shoplifted book.</p>
+<p id="fact">"Rhythm" is the longest English word without a vowel.</p>
 </div>
 <br>
 <div align="center">
