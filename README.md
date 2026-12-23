@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">"Rhythm" is the longest English word without a vowel.</p>
+<p id="fact">In 1933, Mickey Mouse, an animated cartoon character, received 800,000 fan letters.</p>
 </div>
 <br>
 <div align="center">
