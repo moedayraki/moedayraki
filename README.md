@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Mozart wrote the nursery rhyme `twinkle, twinkle, little star` at the age of 5.</p>
+<p id="fact">A standard slinky measures 87 feet when stretched out.</p>
 </div>
 <br>
 <div align="center">
