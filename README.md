@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">A standard slinky measures 87 feet when stretched out.</p>
+<p id="fact">Babies are born without knee caps. They don't appear until the child reaches 2-6 years of age.</p>
 </div>
 <br>
 <div align="center">
