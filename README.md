@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Babies are born without knee caps. They don't appear until the child reaches 2-6 years of age.</p>
+<p id="fact">The U.S. Post Office handles 43 percent of the world’s mail.</p>
 </div>
 <br>
 <div align="center">
