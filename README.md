@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">The U.S. Post Office handles 43 percent of the world’s mail.</p>
+<p id="fact">The name of all continents in the world end with the same letter that they start with.</p>
 </div>
 <br>
 <div align="center">
