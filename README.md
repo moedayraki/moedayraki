@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">The name of all continents in the world end with the same letter that they start with.</p>
+<p id="fact">When the University of Nebraska Cornhuskers play football at home, the stadium becomes the state`s third largest city.</p>
 </div>
 <br>
 <div align="center">
