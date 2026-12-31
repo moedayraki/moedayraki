@@ -24,7 +24,7 @@
 <br>
 <div align="center">
 <h3>Today's Useless Fact</h3>
-<p id="fact">Broccoli and cauliflower are the only vegetables that are flowers.</p>
+<p id="fact">A crocodiles tongue is attached to the roof of its mouth.</p>
 </div>
 <br>
 <div align="center">
